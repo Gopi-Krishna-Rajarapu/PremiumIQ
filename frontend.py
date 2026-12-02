@@ -37,7 +37,7 @@ categories = {
     "Employment_Status" : {'Salaried' : (1,0), 'Self-Employed' : (0,1), 'Freelancer' : (0,0)}
 }
 
-st.title("PremiumSense")
+st.title("PremiumIQ")
 
 st.subheader("Smart Life Insurance Premium Estimator")
 # receive the user data
