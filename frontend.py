@@ -19,7 +19,7 @@ scale_cols = scaler_data["cols_to_scale"]
     
 
 categories = {
-    "Gender" : {'Male' :0, 'Female' :1},
+    "Gender" : {'Male' :1, 'Female' :0},
     "Insurance_Plan" : {'Bronze': 0 , 'Silver': 1, 'Gold' : 2},
     "Region" : {'Northeast': 0,'Northwest' : 1, 'Southeast':2, 'Southwest':3},
     "BMI_Category" : {'Normal': 0 , 'Obesity' : 1, 'Overweight' : 2, 'Underweight' : 3},
