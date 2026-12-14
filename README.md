@@ -8,7 +8,7 @@
 [![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/Model-XGBoost-green.svg)](https://xgboost.readthedocs.io/)
 
-[**Live Demo**]([https://YOUR-APP-NAME.streamlit.app](https://premiumiq-ml.streamlit.app/)) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
+[**Live Demo**]([(https://premiumiq-ml.streamlit.app/)])· [Report a Bug](../../issues) · [Request a Feature](../../issues)
 
 ![PremiumIQ demo](assets/demo.gif)
 
@@ -41,7 +41,7 @@ Health insurance premiums depend on many factors, and customers rarely know what
 
 The project covers the full ML workflow: data cleaning, feature engineering, model comparison, model export, and an interactive web front end.
 
-> ⚠️ **Disclaimer:** PremiumIQ is an educational project. Outputs are estimates and not an official insurance quote.
+> ⚠️ **Disclaimer:**  Outputs are estimates and not an official insurance quote.
 
 ## Features
 
