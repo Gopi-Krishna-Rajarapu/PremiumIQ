@@ -8,7 +8,7 @@
 [![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/Model-XGBoost-green.svg)](https://xgboost.readthedocs.io/)
 
-[**Live Demo**](https://YOUR-APP-NAME.streamlit.app) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
+[**Live Demo**]([https://YOUR-APP-NAME.streamlit.app](https://premiumiq-ml.streamlit.app/)) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
 
 ![PremiumIQ demo](assets/demo.gif)
 
