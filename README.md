@@ -60,7 +60,7 @@ The project covers the full ML workflow: data cleaning, feature engineering, mod
 
 | BMI calculator | Mobile view |
 |:---:|:---:|
-| ![BMI](assets/screenshot-bmi.png) | ![Mobile](assets/screenshot-mobile.png) |
+| ![BMI](assets/screenshot-bmi.png) | ![Mobile](assets/screenshot-mobile.jpeg) |
 
 ## Tech Stack
 
